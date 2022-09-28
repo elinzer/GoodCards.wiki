@@ -38,11 +38,42 @@
 
 ## Decks
 
-* As a logged in user I want to be able to create a new deck, view my current decks, edit my decks, and delete my decks.
-* A logged out user should be able to see existing decks.
+### Create A Deck
+* As a logged in user I want to be able to create a new deck.
+     * When I'm on the create-deck page:
+          * I can easily create a deck and then be directed back to my collection of decks.
+
+### View Decks
+* A logged in user should be able to see their decks from their decks page.
+* All users should be able to see existing decks created by users.
+
+### Edit Decks
+* As a logged in user I want to be able to update my deck.
+     * When I'm viewing my deck I should be able to:
+         * Add a card
+         * Remove a card
+         * Change description
+         * Change preview image
+
+### Delete Deck
+* As a logged in user I want to be able to delete my deck
+     * When I'm viewing my deck or on my deck collection page I should be able to hit a button to delete my deck
+
 
 ## Comments
 
-* As a logged in user I want to be able to comment on other people's decks and edit or delete my comments.
-* A logged out user should be able to read existing comments.
+### Write comment
+* As a logged in user I want to be able to comment on other people's decks.
+     * When I'm on another user's deck (if I haven't already commented) I would like to leave a comment on that deck.
+
+### View Comments
+* All users should be able to view comments on decks.
+
+### Update Comment
+* As a logged in user I want to be able to edit my comment on another deck.
+     * When I'm on a deck I have commented on already, I would like to be able to edit my comment right there.
+
+### Delete Comment
+* As a logged in user I want to be able to delete my comment on another deck.
+     * When I'm on a deck I have commented on already, I would like to be able to delete my comment right there.
 
