@@ -21,9 +21,10 @@
 
 # Bonus Features
 
-## Favorite Cards
-* Logged in users can highlight their favorite cards.
-
 ## User Profiles
 * Logged in users can personalize their profiles with more information about their style of play.
+* Profiles will include Favorite card section (see below).
 * All users can view profiles.
+
+## Favorite Cards
+* Logged in users can highlight their favorite cards.
