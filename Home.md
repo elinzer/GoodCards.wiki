@@ -1,1 +1,1 @@
-Welcome to the GoodCards wiki!
+Welcome to the GoodCards Wiki. Please see sidebar to the right to navigate.
