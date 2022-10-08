@@ -19,7 +19,7 @@
 * Logged in users can edit and delete their own Comments.
 * All users can view comments on Decks.
 
-# Bonus Features
+# Upcoming Features
 
 ## User Profiles
 * Logged in users can personalize their profiles with more information about their style of play.
