@@ -386,7 +386,7 @@ Creates and returns a new deck.
 
 ### Update a Deck by id
 
-Updates and returns an existing business.
+Updates and returns an existing deck.
 
 * Require Authentication: true
 * Require proper authorization: Deck must belong to the current user
