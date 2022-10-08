@@ -11,7 +11,7 @@
 
 ## Decks
 * Logged in users can create new Decks.
-* Logged in users can edit or delete their Decks.
+* Logged in users can edit or delete their Decks (deck details and card addition/removal).
 * All users can view existing Decks.
 
 ## Comments
